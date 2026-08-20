@@ -179,7 +179,12 @@ resume bullet or a portfolio repo.
 - Add error bars on the T_c crossings themselves (currently point estimates
   from bootstrap-derived Binder curves, not bootstrapped crossings).
 
-#Figures
+## Figures
 
-<img width="758" height="616" alt="Screenshot 2026-08-20 at 12 12 53 AM" src="https://github.com/user-attachments/assets/708032e8-dc9f-4071-a5f4-1741c6faf279" />
+<img width="1650" height="1350" alt="fig1-4_observables" src="https://github.com/user-attachments/assets/c86d12ba-b1e9-4bfa-a226-5416d29e0f09" />
 
+<img width="1650" height="675" alt="fig5_scaling_collapse" src="https://github.com/user-attachments/assets/daa41048-fbb1-4ff8-919d-de691f6969bd" />
+
+<img width="900" height="675" alt="fig6_autocorrelation" src="https://github.com/user-attachments/assets/fb08c2f6-21fb-4811-b73a-a72ea3904d83" />
+
+<img width="825" height="675" alt="fig_gamma_fit" src="https://github.com/user-attachments/assets/fa3cc1f3-cdfc-4e66-98d1-1e8fac7a5218" />
