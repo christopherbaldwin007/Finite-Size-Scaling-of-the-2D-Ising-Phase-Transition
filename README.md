@@ -181,5 +181,5 @@ resume bullet or a portfolio repo.
 
 ##Figures
 
-https://github.com/christopherbaldwin007/Finite-Size-Scaling-of-the-2D-Ising-Phase-Transition/blob/main/fig1-4_observables.png
+-https://github.com/christopherbaldwin007/Finite-Size-Scaling-of-the-2D-Ising-Phase-Transition/blob/main/fig1-4_observables.png
 
