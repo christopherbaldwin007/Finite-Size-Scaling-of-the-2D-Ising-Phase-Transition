@@ -178,3 +178,8 @@ resume bullet or a portfolio repo.
   the T_c(L) shift or a joint fit, rather than only fitting γ/ν.
 - Add error bars on the T_c crossings themselves (currently point estimates
   from bootstrap-derived Binder curves, not bootstrapped crossings).
+
+##Figures
+
+https://github.com/christopherbaldwin007/Finite-Size-Scaling-of-the-2D-Ising-Phase-Transition/blob/main/fig1-4_observables.png
+
