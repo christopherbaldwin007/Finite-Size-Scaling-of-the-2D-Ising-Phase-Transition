@@ -179,7 +179,7 @@ resume bullet or a portfolio repo.
 - Add error bars on the T_c crossings themselves (currently point estimates
   from bootstrap-derived Binder curves, not bootstrapped crossings).
 
-##Figures
+#Figures
 
--https://github.com/christopherbaldwin007/Finite-Size-Scaling-of-the-2D-Ising-Phase-Transition/blob/main/fig1-4_observables.png
+<img width="758" height="616" alt="Screenshot 2026-08-20 at 12 12 53 AM" src="https://github.com/user-attachments/assets/708032e8-dc9f-4071-a5f4-1741c6faf279" />
 
